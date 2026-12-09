@@ -1,0 +1,6 @@
+{
+  "name": "آزمون ارشد صنایع غذایی ۱۴۰۵",
+  "description": "برنامه آزمون کارشناسی ارشد علوم و مهندسی صنایع غذایی سال ۱۴۰۵ با قابلیت نمایش و خواندن خودکار سوال و پاسخ درست، تنظیمات زمان اسلاید و فعال‌سازی برنامه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

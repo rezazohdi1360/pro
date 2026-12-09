@@ -1,0 +1,610 @@
+### بخش اول: زبان عمومی و تخصصی (انگلیسی)
+
+**PART A: Vocabulary**
+**Directions: Choose the word (1), (2), (3), or (4) that best completes each sentence.**
+
+1- Remember that Instagram is not a good .................... of medical and health-related information.
+1) discovery
+2) source
+3) cause
+4) agreement
+
+2- Management says that the person who built the building is .................... for the current problems.
+1) leading
+2) different
+3) surprising
+4) responsible
+
+3- The psychologist told him to .................... on the part of the problem that troubled him.
+1) focus
+2) solve
+3) blame
+4) base
+
+4- Some of his scenarios are too extreme, but they have the .................... of acknowledging the darkness that lies in all human hearts.
+1) dissipation
+2) omission
+3) advantage
+4) flaw
+
+5- You can easily .................... some students to a category, and some students belong to several, and some just sit in the back and all you know is their names.
+1) assign
+2) abdicate
+3) rejoice
+4) falter
+
+6- What aggravated his offense was the .................... attitude he exhibited before the jury in the courtroom.
+1) ingenious
+2) defiant
+3) versatile
+4) reverent
+
+7- In a video statement, Mr. Comey declared his innocence and welcomed an opportunity to .................... himself in a trial.
+1) obviate
+2) vindicate
+3) repudiate
+4) retaliate
+
+**PART B: Cloze Test**
+**Directions: Read the following passage and decide which choice (1), (2), (3), or (4) best fits each space.**
+
+Modern psychologists have many interests, ....................(8) upon different theories and approaches depending on what they are studying. There has been tremendous growth in the topics studied by psychologists ....................(9) developments in computers and data analysis. The American Psychological Association currently has 45 divisions, ....................(10) representing areas of special interest to psychologists.
+
+8- 
+1) drawing
+2) that draw
+3) draw
+4) who draws
+
+9- 
+1) that part is due to
+2) of which part due to
+3) whose due part into
+4) due in part to
+
+10- 
+1) which
+2) they
+3) each
+4) them
+
+**PART C: Reading Comprehension**
+**PASSAGE 1:**
+Like other chemicals, many gases are used in food science and processing applications. Many dietary components, for example, occur in hydrated forms such as monohydrates or pentahydrates, which contain a specified amount of water molecules per molecule of the item. Additionally, understanding the properties and roles of gases in the food industry helps assess the feasibility of incorporating gas hydrates into these processes as they are mixtures of water and gas. Commonly used gases play a crucial role in food production, especially concerning preservation, packaging, and atmosphere modification.
+
+Gases enhance product quality, extend shelf life, and ensure safety at different stages of food processing. They offer unique properties that enable the preservation and modification of the food environment. By creating modified atmospheres (gas- modified atmosphere packaging, GMAP), gases can inhibit microbial growth, delay oxidation processes, and maintain the sensory attributes of food products. Gas solubility varies significantly, with CO2 highly soluble in water and N2, O2, and Ar poorly soluble. Gases such as nitrogen, carbon dioxide, and ozone are crucial for food preservation, preventing spoilage, maintaining freshness, and enhancing marketability. Oxygen and ethylene are used selectively to maintain the natural freshness of perishable products.
+
+11- The underlined word "specified" in paragraph 1 is closest in meaning to
+1) particular
+2) small
+3) vast
+4) uncertain
+
+12- The underlined word "they" in paragraph 1 refers to
+1) gas hydrates
+2) mixtures
+3) processes
+4) properties and roles
+
+13- All of the following words are mentioned in the passage EXCEPT
+1) creating
+2) concerning
+3) hydrogen
+4) nitrogen
+
+14- According to paragraph 2, gases can preserve the sensory attributes of food products through
+1) their poor solubility in water
+2) modification of atmospheres
+3) accelerating oxidation processes
+4) their being poorly soluble in water
+
+15- According to the passage, which of the following statements is true?
+1) Commonly used gases have so far been ineffectual for food packaging applications.
+2) Few gases and other chemicals are used in food science and processing applications.
+3) Only highly soluble gases can be used for purposes such as maintaining food freshness.
+4) The exceptional qualities of gases make it possible to employ them in the food industry.
+
+**PASSAGE 2:**
+Over the past few decades, the environmental issues in the globalized agro-industrial food system—that is, the ways in which institutions, agriculture and farmers, food industries, and consumers organize their practices to produce, prepare, and consume food products—have raised concerns about their long-term sustainability. These concerns comprise environmental issues (e.g., air pollution, species diversity, ecosystem integrity, increased food miles, intensive livestock production), socioeconomic issues (rural impoverishment and vulnerability of small farmers), and nutritional and health issues associated with inappropriate food consumption and unhealthy diets. Today, the impacts of these problems and the ways to address them are at the center of the political agenda, reform programs, and future goals and scenarios. They call for an ‘ecological transition’ through innovation that develops and diffuses clean technologies and initiates broader changes in sociotechnical systems.
+
+These changes aim to mitigate the socioeconomic, nutritional, and environmental impacts of the world’s dominant industrial food system and transform consumers’ behavior and even the meaning of what they are eating. Initiating an environmental transition is motivating actors to eco-innovate supply chains that mitigate the lifecycle environmental impacts of food products by reducing the social and production costs related to conventional agriculture and food processing. Nonetheless, implementing these sustainable policies in strategic management and business models remains difficult. In the agri-food industries, implementation is slow because of a shortage of capabilities and competencies necessary to implement the sustainable development goals (SDGs) operationally.
+
+16- The underlined word “impoverishment” in paragraph 1 is closest in meaning to
+1) distribution
+2) disadvantage
+3) empowerment
+4) optimization
+
+17- According to paragraph 1, nowadays, programs and scenarios looking beyond the present time demand
+1) innovations capable of stimulating transformations in sociotechnical systems
+2) an ‘ecological transition’ through the exclusion of various clean technologies
+3) a focus on the impacts of environmental issues rather than how to address them
+4) agendas designed to intensify inappropriate food consumption and unhealthy diets
+
+18- According to paragraph 2, reduction of the social and production expenses associated with traditional food processing would lead to
+1) aggravating the socioeconomic impacts of the world’s dominant industrial food system
+2) alleviation of the environmental impacts made through the lifecycle of food products
+3) the impossibility of implementing sustainable policies in terms of strategic management
+4) a substantial lack of motivation on the part of actors for eco-innovation in supply chains
+
+19- According to the passage, which of the following statements is NOT true?
+1) Regarding food, it is possible to alter people's conduct and perception of what they consume.
+2) Today, shortage of competencies is significantly reducing the pace of implementing sustainable policies.
+3) Concerns about environmental issues have included both the production and consumption of food products.
+4) Socioeconomic issues are in particular direct consequences of environmental issues such as air pollution.
+
+20- The passage provides sufficient information to answer which of the following questions?
+I. In which decade did environmental issues in the agro-industrial food system gain prominence?
+II. What are some successfully-implemented examples of eco-innovate supply chains?
+III. Do concerns about sustainability in food industry have a temporal dimension?
+1) I and II
+2) I and III
+3) Only II
+4) Only III
+
+**PASSAGE 3:**
+UNEP (2018) reports an annual global production of around 300 million metric tons of plastic waste, with nearly 8 million tons entering the oceans, causing severe ecological damage. In response to these challenges, a paradigm has shifted toward sustainable packaging solutions, particularly biodegradable materials derived from natural polysaccharides. [1] These materials, such as starch, chitosan, alginate, and pectin, are gaining attention due to their renewable origins, biodegradability, and minimal environmental footprint. Natural polysaccharides are carbohydrate-based polymers found abundantly in nature, making them cost-effective and environmentally friendly alternatives to synthetic polymers. Agricultural sources such as corn and cassava serve as primary raw materials for starch extraction. [2] Similarly, chitosan, a derivative of chitin found in crustacean shells, has garnered interest for its antimicrobial and antioxidant properties, which can enhance food preservation. Alginate, extracted from brown seaweed, and pectin, derived from fruit peels, are also notable for their ability to form edible films and coatings with excellent barrier properties against oxygen and moisture.
+
+The environmental benefits of biodegradable packaging materials are well-documented. Unlike conventional plastics, which can take hundreds of years to decompose, polysaccharide-based materials exhibit rapid biodegradation, decomposing within months in natural environments. Furthermore, their production often involves lower carbon emissions than petroleum-based plastics, aligning with global efforts to mitigate climate change. For instance, a life cycle assessment (LCA) study by Tabone et al. (2010) revealed that starch-based packaging materials generate 68% fewer greenhouse gas emissions than their synthetic counterparts. In addition to environmental advantages, natural polysaccharides offer functional benefits that are particularly relevant to the food industry. [3] For instance, chitosan-based films have been shown to inhibit the growth of foodborne pathogens like Listeria monocytogenes and Escherichia coli, extending the shelf life of perishable products by up to 50%. Similarly, alginate coatings have been used to preserve the freshness of fruits and vegetables by reducing water loss and oxidative spoilage. [4]
+
+21- Which of the following techniques is used in paragraph 1?
+1) Anecdote
+2) Direct quotation
+3) Statistics
+4) Rhetorical question
+
+22- According to paragraph 1, which of the following is true about pectin and alginate, respectively?
+1) The former enjoys excellent barrier properties for barricading oxygen, while the latter is only resistant against moisture.
+2) The latter, extracted from brown seaweed, is notable for its unique ability to form coatings that cannot be consumed as food.
+3) The former is extracted from fruit peels and can form layers that are very efficient in blocking oxygen and humidity.
+4) The former is only resistant against moisture, while the latter enjoys excellent barrier properties for barricading oxygen.
+
+23- According to paragraph 2, all of the following are true EXCEPT that
+1) abundant evidence confirms the environmental efficiency of biodegradable packaging materials
+2) so far, around 50% of chitosan-based films have been able to prevent the growth of foodborne pathogens
+3) the functional benefits of natural polysaccharides are not solely confined to those relevant to the food industry
+4) synthetic packaging materials generate 68% more greenhouse gas emissions than their starch-based counterparts
+
+24- Which of the following can best describe the author's attitude to the use of natural polysaccharides in the food industry?
+1) Ambivalence
+2) Disapproval
+3) Endorsement
+4) Suspicion
+
+25- In which position marked by [1], [2], [3] and [4], can the following sentence best be inserted in the passage?
+"Despite these promising attributes, the widespread adoption of polysaccharide-based packaging faces several challenges."
+1) [1]
+2) [2]
+3) [3]
+4) [4]
+
+---
+
+### بخش دوم: ریاضیات
+
+26- کدام مورد برای عدد مختلط \(z = -\frac{\sqrt{3}}{2} + \frac{1}{2}i\) درست است؟
+1) \(z^2 = -\frac{1}{z}\)
+2) \(z^2 = \frac{1}{z}\)
+3) \(z^2 = -\frac{i}{z}\)
+4) \(z^2 = \frac{i}{z}\)
+
+27- برد تابع \(f(x) = e^{\sin 2x + 2\sin x + 3}\)، کدام است؟
+1) \([\sqrt{e}, e^{4\sqrt{e}}]\)
+2) \((e^{\sqrt{e}}, e^{4\sqrt{e}}]\)
+3) \([e^{\sqrt{e}}, e^{4\sqrt{e}}]\)
+4) (گزینه ۴ در تصویر ناخوانا بود)
+
+28- فرض کنید خطوط مماس بر منحنی \(f(x) = ax^3 - x^2 + 5\) در دو نقطه متمایز واقع بر منحنی، با جهت مثبت محور x، زاویه ۴۵ درجه می‌سازد. کدام مورد درست است؟
+1) \(a = -\frac{1}{3}\)
+2) \(a < -\frac{1}{3}\)
+3) \(a \neq 0\) و \(a > -\frac{1}{3}\)
+4) هیچ مقداری برای a وجود ندارد.
+
+29- فرض کنید \(f(x) = 2\int_{1}^{x} dt\) (متن دقیق فرمول در فایل مخدوش بود)، کدام مورد درست است؟
+1) \(f(x) = \int_{1}^{x} \frac{du}{u}\)
+2) \(f(x) = 2\int_{1}^{x} \frac{du}{u}\)
+3) \(f(x) = -2\int_{1}^{x} \frac{du}{u}\)
+4) \(f(x) = \int_{-1}^{2x} \frac{du}{u}\)
+
+30- طول قوس منحنی \(y = \ln(1-\frac{1}{x})\)، در بازه \([0, \frac{1}{2}]\) کدام است؟
+1) \(\ln 3 - \frac{1}{2}\)
+2) \(2\ln 3 - 1\)
+3) \(\ln 3 + \frac{1}{2}\)
+4) \(4\ln 3 - 2\)
+
+31- حجم جسم حاصل از دوران ناحیه محدود به منحنی \(y = e^{-x}\) واقع در ربع اول و محور x، حول محور y کدام است؟
+1) \(1\)
+2) \(\pi\)
+3) \(2\pi\)
+4) \(3\)
+
+32- مقدار سری \(\sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{(\sqrt{2})^{n-1}}\) کدام است؟
+1) \(\frac{2-\sqrt{2}}{2}\)
+2) \(\frac{2-\sqrt{2}}{2}\) (فرمول‌ها در فایل تکراری و مخدوش بود)
+3) \(\frac{2+\sqrt{2}}{2}\)
+4) \(\frac{2+\sqrt{2}}{2}\)
+
+33- معادله صفحه قائم بر منحنی حاصل از تقاطع رویه‌های (متن ناخوانا) و \(y^2 + z^2 = 10\) در نقطه \((1,1,3)\) کدام است؟
+1) \(3X + Y - Z = 1\)
+2) \(X + 3Y - Z = 1\)
+3) \(X + Y - 3Z = -7\)
+4) \(3X + 3Y - Z = 3\)
+
+34- فرض کنید \(u = xy + \ln z\)، \(w = xy + \ln z\)، \(z = \cos u\) و \(y = u + v\)، \(x = \frac{y^2}{u}\)، مقدار \(w\) در \((u, v) = (-1, 2)\) کدام است؟
+1) \(4\)
+2) صفر
+3) \(-4\)
+4) \(-8\)
+
+35- اگر \(y \neq 0\)، (متن سوال در فایل کاملاً مخدوش بود).
+
+36- برای تابع \(f(x, y) = x \cos y\) کدام مورد درست است؟
+1) f دارای نقاط زینی و مینیمم نسبی است.
+2) f دارای نقاط زینی و مینیمم نسبی نیست.
+3) f دارای نقاط زینی است، ولی نقطه مینیمم نسبی ندارد.
+4) f دارای نقاط زینی نیست، ولی نقطه مینیمم نسبی دارد.
+
+*(سوالات ۳۷ تا ۴۰ نیز در فایل به دلیل فرمول‌نویسی نامفهوم و به هم ریختگی متن، قابل بازنویسی دقیق نبودند).*
+
+---
+
+### بخش سوم: علوم و مهندسی صنایع غذایی
+*(سوالات ۴۱ تا ۶۴ در فایل متنی وجود نداشتند)*
+
+65- در کدام نوع کنسرو امکان رشد کلستریدیوم بوتولینوم فراهم است؟
+1) آب میوه‌جات
+2) خیارشور
+3) رب گوجه‌فرنگی
+4) گوشت و ماهی
+
+66- میکروارگانیسم‌ها در کدام مرحله (فاز) از رشد، نسبت به تغییرات محیطی آسیب‌پذیرتر هستند؟
+1) انتهای فاز سکون
+2) تطبیق
+3) سکون
+4) لگاریتمی
+
+67- مهم‌ترین معیار برای تولید غذای پروبیوتیک، کدام است؟
+1) میزان چربی
+2) میزان پروتئین
+3) حداقل جمعیت میکروبی \(10^7\) C.F.U
+4) حداقل جمعیت میکروبی \(10^6\) C.F.U
+
+68- کاربرد اشعه برای کدام مورد به‌منظور از بین بردن جمعیت میکروبی اعمال می‌شود؟
+1) سوسیس و سایر فرآورده‌های گوشتی
+2) مواد غذایی پودری
+3) مواد غذایی با aw بالا
+4) مواد غذایی دارای قند زیاد
+
+69- کدام باکتری بیشتر در گوشت ماکیان و تخم‌مرغ دیده می‌شود؟
+1) Clostridium botulinum
+2) Salmonella enterica
+3) Shigella dysenteriae
+4) Vibrio cholera
+
+70- پاتولین نتیجه فعالیت کدام گروه از میکروارگانیسم‌ها در مواد غذایی است؟
+1) باکتری‌ها
+2) پروتوزوآها
+3) کپک‌ها
+4) مخمرها
+
+71- فساد "Ring rot" در سیب‌زمینی توسط کدام میکروارگانیسم ایجاد می‌شود؟
+1) Corynebacterium sepedonicum
+2) Pseudomonas solanacearum
+3) Xanthomonas campestris
+4) Erwinia carotovora
+
+72- بیماری غذایی حاصل از مصرف ماهی آلوده که عوارض مشخصه آن اختلال در دو دستگاه عصبی و گوارشی است، چه نام دارد؟
+1) Ciguatera Poisoning
+2) Toxoplasmosis
+3) Scombroid poisoning
+4) Staphylococcus intoxication
+
+73- در فساد نرم (soft rot) سبزیجات، کدام ویژگی نقش کلیدی در تخریب بافت گیاهی توسط باکتری‌های عامل دارد؟
+1) اکسیداسیون ترکیبات فنولی توسط مخمرها
+2) فعالیت قارچ‌های لیپولیتیک در سطح محصول
+3) تولید آنزیم‌های پکتیناز توسط باکتری‌های گرم منفی
+4) تولید گازهای نیتروژن‌دار توسط باکتری‌های بی‌هوازی
+
+74- کدام تست برای شناسایی باکتری «Staphylococcus aureus» به کار می‌رود؟
+1) Catalase test
+2) ATP assay
+3) Oxidase test
+4) Thermos table nuclease test
+
+75- مهم‌ترین عامل فساد میکروبی در محصولات گوشتی بسته‌بندی شده تحت خلأ کدام است؟
+1) Clostridium Sporogenes
+2) Bacillus Cereus
+3) Pseudomonas aeruginosa
+4) Enterococcus faecalis
+
+76- کدام جنس، قابلیت تولید اسپور در مواد غذایی را دارد؟
+1) استرپتوکوکوس
+2) باسیلوس
+3) کلی‌فرم‌ها
+4) لاکتوباسیلوس‌ها
+
+77- حضور کلیفرم در شیر پاستوریزه نمایانگر کدام است؟
+1) آلودگی مجدد بعد از فرایند پاستوریزاسیون
+2) پاستوریزاسیون مناسب
+3) فساد سایکروتروفیک
+4) تخمیر لاکتیکی
+
+78- مهم‌ترین عامل فساد خمیر پیتزای یخچال گذاری شده، کدام است؟
+1) باسیلوس‌ها
+2) کپک‌ها
+3) مخمرها
+4) باکتری‌های لاکتیک اسید
+
+79- کدام میکروارگانیسم در فرایند تهیه کلم‌شور تخمیری استفاده می‌شود؟
+1) Leuconostoc mesenteroides
+2) Aspergillus oryzae
+3) Staphylococcus aureus
+4) Escherichia coli
+
+80- کدام ترکیب به‌عنوان ضدکپک در مواد غذایی به کار می‌رود؟
+1) پروپیونات‌ها
+2) سیتریک اسید
+3) لاکتیک اسید
+4) نیتریت اسید
+
+**تکنولوژی مواد غذایی (تکنولوژی لبنیات، قند، روغن، غلات، کنسرو، اصول نگهداری):**
+81- کدام مورد درخصوص منحنی «TDT» درست است؟
+1) با کاهش Zما کوچک‌تر می‌شود.
+2) افزایش یا کاهش دما، تأثیری بر Z ندارد.
+3) هرچه Z کمتر شود، شیب منحنی نیز کمتر می‌شود.
+4) هرچه Z بیشتر باشد، شیب منحنی کمتر است.
+
+82- کدام مورد در ارتباط با محصولات منجمد و نگهداری‌شده در دمای ۱۰- درجه سلسیوس، درست است؟
+1) فعالیت میکروارگانیسم‌ها و آنزیم‌ها متوقف شده است.
+2) فعالیت مخمر، کپک‌ها و باکتری‌ها متوقف ولی فعالیت آنزیم‌ها متوقف نشده است.
+3) فعالیت مخمر و کپک متوقف شده ولی برخی باکتری‌های سرمادوست و آنزیم‌ها فعال‌اند.
+4) اگر pH محیط خشتی باشد، باکتری‌های سرمادوست فعال و بقیه فعالیت‌های بیولوژیکی متوقف است.
+
+83- دمای (برحسب سلسیوس) نگهداری گوجه فرنگی چقدر است؟
+1) ۱۳
+2) ۷
+3) ۳
+4) ۱
+
+84- کدام روش برای کپک نزدن رب گوجه فرنگی بعد از باز کردن بسته و نگهداری در یخچال، مناسب است؟
+1) بسته‌بندی در قوطی‌های کوچک یک‌بار مصرف
+2) استفاده از بنزوات سدیم برای جلوگیری از کپک زدن
+3) بسته‌بندی در تیوب‌های بزرگ شبیه تیوب خمیر دندان
+4) استفاده از آب برای پوشش روی رب داخل قوطی بازشده
+
+85- کدام میوه از نوع کلیماکتریک است؟
+1) انگور
+2) پرتقال
+3) سیب
+4) هندوانه
+
+86- از دستگاه Retort برای کدام مورد استفاده می‌کنند؟
+1) Canning
+2) Drying
+3) Freezing
+4) Frying
+
+87- چرا در کنسروسازی از بخار اشباع در اتوکلاو استفاده می‌کنند؟
+1) استفاده از گرمای نهان کندانس بخار، راندمان افزایش دمای کنسرو را بالا می‌برد.
+2) سرعت انتقال گرما از بخار بیشتر از سرعت انتقال کندانس بخار روی کنسرو است.
+3) گرمای محسوس بخار اشباع باعث سرعت بیشتر انتقال گرما به کنسرو می‌شود.
+4) با بخار اشباع، رساندن دمای مرکز قوطی کنسرو به دمای ۱۲۰ درجه سلسیوس ممکن می‌شود.
+
+88- در فرایند حرارتی قوطی‌های کنسرو، علامت D به کدام معنا است؟
+1) کاهش ۱۲ سیکل لگاریتمی از جمعیت یک میکروارگانیسم خاص
+2) تعداد درجه فارنهایت جهت کاهش یک سیکل لگاریتمی در منحنی TDT
+3) مدت زمان در یک دمای معین برای کاهش یک سیکل لگاریتمی میکروب‌ها
+4) ارزش حرارتی یک فرایند حرارتی برحسب تعداد دقیقه در ۲۵۰ درجه فارنهایت
+
+89- برای نگهداری میوه‌های خشک، آنها را تا چه فعالیت آبی خشک کنیم؟
+1) ۰/۸۹
+2) ۰/۷۹
+3) ۰/۶۹
+4) ۰/۵۹
+
+90- چرا در فرآوری کنسروها، استفاده از اتوکلاو ضروری است؟
+1) برای استفاده از بخار فوق اشباع در فرآوری، اتوکلاو ضروری است.
+2) در اتوکلاو، سرعت بخار اشباع به درون قوطی کنسرو بیشتر است.
+3) اتوکلاو باعث سرعت‌بخشی انتقال گرما از آب اشباع به داخل قوطی کنسرو می‌شود.
+4) بدون اتوکلاو امکان رساندن دمای مرکز قوطی کنسرو به ۱۲۰ درجه سلسیوس نیست.
+
+91- کدام مورد درخصوص دستگاه کلاریفایر و سپراتور مورد استفاده در فرایند شیر، نادرست است؟
+1) سپراتورها دارای دو خروجی در بالا هستند.
+2) کاسه سپراتورها دارای منافذ توزیع شیر است.
+3) کاسه‌های کلاریفایر فاقد منافذ توزیع شیر هستند.
+4) فاصله بین کاسه‌های کلاریفایر جداسازی چربی را منتفی می‌کند.
+
+92- آغاز تجمع میسل‌های کازئینی و شکل‌گیری لخته، نتیجه کدام مورد از تغییرات در سطح میسل است؟
+1) شکسته‌شدن زنجیره بتاکازئین در دمای بالا
+2) شکسته‌شدن بخش آب‌دوست زنجیره کاپاکازئین
+3) هیدرولیز بتاکازئیدی به گاما کاردیدی و پروتئوز پپتون
+4) انتقال بتاکازئین از میسل به محیط و برعکس در شرایط سرد
+
+93- در رابطه با تکمیل فرایند حرارتی پاستوریزاسیون شیر در سامانه پاستوریزاتور، بعد از اعمال دمای پاستوریزاسیون، کدام مورد بیانگر فرایند درست‌تر و ایمن است؟
+1) ورود شیر به لوله‌های نگهدارنده دما
+2) ورود شیر به قسمت تبادل‌کننده‌های بازیافت حرارتی پاستوریزاتور
+3) به‌کارگیری واحد هموژنیزاسیون جذبی در خط، همراه با سامانه حساسگر حرارتی پاستوریزاتور
+4) اتصال سامانه پاستوریزاتور به مخزن هواگیر و ایجاد خلأ با هدف کاهش ایجاد پوسته در سطوح تبادل
+
+*(سوالات ۹۴ تا ۱۰۰ در فایل موجود نبودند)*
+
+101- کدام مورد در رابطه با سامانه تبخیر چندهدفه‌ای درست است؟
+1) استفاده از بخار برگشتی از توربین در بدنه اول تبخیر
+2) گازهای غیرقابل کندانس، همراه با آب ستون بارومتریک خارج می‌شود.
+3) مقدار خلأ یکنواخت در همه بدنه‌ها، مهم‌ترین عامل تبخیر در دمای پایین‌تر در بدنه‌ها است.
+4) بخار حاصل از تبخیر آب شربت در هر بدنه با انتقال به کندانسور یا ستون بارومتریک، خلأ پایدار ایجاد می‌کند.
+
+102- کدام مورد در خصوص وجود ترکیبات رنگی در فرایند شربت چغندرقند، درست‌تر است؟
+1) عدم وجود ملانوئیدین در شربت خام
+2) وجود حداکثری ملانین در شربت تصفیه‌شده
+3) وجود حداکثری ملانین‌ها و کارامل در پخت‌ها
+4) وجود حداکثری ملانوئیدین‌ها و کمپلکس‌های رنگی فنل - آهن در پخت‌ها
+
+103- اگر زمان عملیات عصاره‌گیری از خلال در دیفیوزر بیشتر از حد شود، امکان وقوع کدام پدیده بیشتر می‌شود؟
+1) درجه خلوص شربت خام کمتر می‌شود.
+2) ضایعات قندی تفاله، بیشتر می‌شود.
+3) مقدار قند واردشده به شربت خام کمتر می‌شود.
+4) چون حرارت بیشتری به خلال‌ها وارد می‌شود، امکان فعالیت‌های میکروبی در دیفیوزر کمتر می‌شود.
+
+104- برای تولید خمیر نان حجیم، تقریباً چند برابر آب با یک برابر آرد مخلوط می‌کنند؟
+1) یک
+2) سه
+3) پنج
+4) شش
+
+105- ساکارومایسس سرویسیا منجر به از بین رفتن کدام مورد در خمیر می‌شود؟
+1) فیتات‌ها
+2) گلیادین
+3) گلیکوزیدها
+4) همی سلولز
+
+106- پروتئین سورگوم چه نام دارد؟
+1) اوئین
+2) اورزین
+3) کافیرین
+4) هوردئین
+
+107- کدام دانه‌های غلات، دارای گرانول مرکب هستند؟
+1) ارزن و ذرت
+2) برنج و جو
+3) برنج و یولاف
+4) یولاف و سورگوم
+
+108- برای آرد ضعیف نانوایی که شبکه گلوتنی تشکیل نمی‌دهد، کدام ترکیب استفاده می‌شود؟
+1) یک درصد نمک اضافی
+2) یک درصد منو و دی‌گلیسیرید
+3) دو درصد روغن شورتنینگ
+4) ۶۰ ppm آسکوربیک اسید
+
+109- کاربوپسیس دانه غله به کدام قسمت آن گفته می‌شود؟
+1) اپی‌درمپس و پوشش دانه غله
+2) لفاف و پوشش گل دانه غله
+3) میوه تک‌دانه و خشک‌دانه غله
+4) پوشش میوه یا پریکارپ دانه غله
+
+110- کریستال مطلوب در کره کاکائو برای تولید شکلات، از کدام نوع است؟
+1) آلفا
+2) بتا
+3) بتا پریم
+4) گاما
+
+111- در اکستراکتور سبدی، دانه روغنی وارد به ترتیب با کدام ماده و چگونه تماس پیدا می‌کند؟
+1) حلال خالص و هم‌جهت
+2) حلال خالص و مخالف جهت
+3) میسلا نیمره‌اشباع و هم‌جهت
+4) میسلا نیمره‌اشباع و مخالف جهت
+
+112- در هنگام استفاده از دستگاه GC برای تشخیص نوع اسیدهای چرب در نمونه روغن، از چه واکنشی برای آماده‌سازی نمونه استفاده می‌شود؟
+1) استریولیز
+2) پیرولیز
+3) گلیسرولیز
+4) متانولیز
+
+113- معمولاً از کدام روش صنعتی جهت تولید لسیتین خوراکی استفاده می‌شود؟
+1) اسیدی
+2) حرارتی
+3) قلیایی
+4) هیدراته‌کردن
+
+114- برای خنثی‌سازی اکثر روغن‌ها و نیز حذف صابون از آن، معمولاً به‌ترتیب چه روشی به کار می‌رود؟
+1) خلط‌گیری با آب و سانتریفیوژ
+2) تصفیه قلیایی با سود - شستشو با آب
+3) تصفیه فیزیکی تحت خلأ - استفاده از خاک
+4) شستشو با الکل به کمک کاتالیزور و سپس با قلیا
+
+115- زمستانه‌کردن روغن، چه نوع روشی است و عدد یدی محصول در این فرایند چه تغییری می‌کند؟
+1) اصلاح روغن - کم
+2) جزبه‌جزبسازی با حلال - کم
+3) جزبه‌جزبسازی خشک - زیاد
+4) تصفیه روغن - تغییری نمی‌کند
+
+**اصول طراحی کارخانجات و مهندسی صنایع غذایی:**
+116- کدام عامل اثر کمتری بر عدد رینولدز دارد؟
+1) دانسیته سیال
+2) قطر لوله انتقال
+3) ویسکوزیته سیال
+4) زبری سطح داخلی لوله
+
+117- در صنایع کنسروکردن مواد غذایی، بیانگر کدام است؟ TDT
+1) Thermal Death Time
+2) Total Death Time
+3) Temperature Death Time
+4) Thermal Death temperature
+
+118- کدام مورد در سیستم سردکننده سردخانه، حتماً باید در خارج از ساختمان سردخانه قرار گیرد؟
+1) کمپرسور
+2) کندانسور
+3) Evaporator
+4) Expansion valve
+
+119- کدام مورد برای تأمین نور در واحدهای تولید، معمول و مناسب نیست؟
+1) استفاده از پنجره‌های سقفی
+2) استفاده از پنجره‌های نزدیک به سقف کاذب
+3) استفاده از لامپ‌های کم‌مصرف باالی خط تولید
+4) استفاده از پروژکتور برای روشن‌کردن درب ورودی انبار
+
+120- در کدام شرایط، دیگ بخار از نوع آب در لوله انتخاب شود بهتر است؟
+1) فشار مورد نیاز ۱۰ بار و ظرفیت ۲۰ تن بر ساعت
+2) فشار مورد نیاز ۱۵ بار و ظرفیت ۱۰ تن بر ساعت
+3) فشار مورد نیاز ۲۵ بار و ظرفیت ۱۰ تن بر ساعت
+4) فشار مورد نیاز ۳۰ بار و ظرفیت ۱۰ تن بر ساعت
+
+121- درصورت خرید دستگاه‌های کارخانه از کشورهای خارجی، «قیمت دستگاه به‌صورت موتازنشده» را با چه اصطلاحی در پیش‌فاکتور قید می‌کنند؟
+1) C&F
+2) CIF
+3) CKD
+4) CRF
+
+122- در زمستان، روی سطح داخلی دیوار سردخانه نگهداری موز، شبنم تشکیل شده است. دلیل این موضوع کدام است؟
+1) عایق‌بندی دیوار سردخانه ضعیف است.
+2) دمای نگهداری سالن سردخانه زیاد است.
+3) رطوبت هوای سردخانه بیش از حد معمول است.
+4) افزایش دمای هوای سردخانه باعث تشکیل شبنم شده است.
+
+123- استراحت خمیر نان پیش از ورود به فر پخت، با کدام علامت در طراحی کارخانه نشان داده می‌شود؟
+1) D
+2) مثلث
+3) دایره
+4) مستطیل (فلش)
+
+124- کدام مورد برای استریل‌کردن و تولید شیر فرادما بهتر است و کاهش تغذیه‌ای کمتری به همراه دارد؟
+1) پاشیدن بخار ۱۴۰ درجه سلسیوس در شیر و سردکردن و بسته‌بندی آسپتیک
+2) پاشیدن شیر در بخار ۱۴۰ درجه سلسیوس و سردکردن و بسته‌بندی آسپتیک
+3) پاشیدن شیر در بخار ۱۴۰ درجه سلسیوس، بسته‌بندی آسپتیک و سردکردن
+4) استفاده از دستگاه تبادل حرارت صفحه‌ای، سردکردن و بسته‌بندی بلافاصله بعد از سردشدن
+
+125- اگر در محفظه‌ای دمای دماسنج حباب تر و خشک هوا برابر شده باشد، کدام مورد درست است؟
+1) دمای هوا برابر با دمای محیط است.
+2) دمای هوا صفر درجه سلسیوس است.
+3) هوا بدون رطوبت و کاملاً خشک است.
+4) هوا در حالت اشباع از نظر رطوبت است.
+
+126- کدام عبارت در ارتباط با خصوصیت حرارتی گوشت گاو، درست است؟
+1) ضریب هدایت حرارت گوشت خشک‌شده از گوشت تازه بیشتر است.
+2) ضریب هدایت حرارت گوشت یخ‌زده از گوشت تازه کمتر است.
+3) ضریب هدایت حرارت گوشت یخ‌زده از گوشت تازه بیشتر است.
+4) ضریب هدایت حرارت گوشت فریزدرایر شده نسبت به خشک‌شده به روش معمول بیشتر است.
+
+127- اگر بخواهیم آب (با چگالی \(1000 \frac{kg}{m^3}\)) به کنسانتره یک آب میوه (با چگالی \(1400 \frac{kg}{m^3}\))، شربتی با چگالی (\(1050 \frac{kg}{m^3}\)) تهیه کنیم، نسبت آب به کنسانتره باید باشد؟
+1) ۸ به ۱
+2) ۷ به ۱
+3) ۶ به ۱
+4) ۵ به ۱
+
+128- با دو برابر شدن ویسکوزیته سیال نیوتنی در جریان آرام، طول ناحیه ورودی لوله چه تغییری می‌کند؟
+1) نصف می‌شود.
+2) دو برابر می‌شود.
+3) چهار برابر می‌شود.
+4) ثابت باقی می‌ماند.
+
+129- چه مقدار انرژی لازم است تا در مدت یک ثانیه، یک کیلوگرم آب اشباع با دمای ۱۰۰ درجه سلسیوس و آنتالپی \(419 \frac{kJ}{kg}\) (\(h_f\)) به بخار آب اشباع با دمای ۱۸۰ درجه سلسیوس و آنتالپی \(277 \frac{kJ}{kg}\) (\(h_g\)) تبدیل شود؟
+1) ۸۰ کیلووات
+2) ۸۰ مگاوات
+3) ۲۳۵۹ کیلووات
+4) ۳۳۷۷۴ کیلووات
+
+130- برای اینکه بتوانیم در زمان مناسب دمای مرکز قوطی کنسرو را به دمای ۱۲۰ درجه سلسیوس برسانیم، نیاز به کدام مورد است؟
+1) فشار مطلق یک اتمسفر در اتوکلاو
+2) فشار گیج یک اتمسفر در اتوکلاو
+3) وجود بخار ۱۲۰ درجه سلسیوس در اتوکلاو
+4) وجود فشار گیج بیشتر از یک اتمسفر در اتوکلاو
